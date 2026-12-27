@@ -1,0 +1,6 @@
+SUPABASE_URL=https://SEU-PROJETO.supabase.co
+SUPABASE_SERVICE_ROLE_KEY=
+# aviso por e-mail (opcional)
+RESEND_API_KEY=
+OWNER_EMAIL=
+EMAIL_FROM=
